@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Puzzle inputs and examples (Advent of Code content, not meant to be shared)
+**/input/
+**/test/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
