@@ -1,5 +1,4 @@
 from pathlib import Path
-from collections import deque
 
 def day4(path: Path="input/day4.txt"):
     """
