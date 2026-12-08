@@ -50,7 +50,5 @@ def day7_2():
     # Not solved yet :(
     return
 
-
-
 if __name__=="__main__":
     day7()
