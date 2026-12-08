@@ -27,7 +27,7 @@ def day8(path: Path="input/day8.txt"):
     """
     Part 2:
     Every round string grows by n, 
-    Optimize time using -> search < or total_length = seed + (n*(n+1))/2 for step n
+    Optimize time using -> search < or == total_length = seed + (n*(n+1))/2 for step n
     -> (search - seed)*2 <= n * (n+1)
 
     len = 25, step = 6, search = 20 -> len - search + step -> 11
@@ -42,7 +42,6 @@ def day8(path: Path="input/day8.txt"):
          1  2     7      7   11  7
     -> 11 copied from 7, 17 copied from 7
     5 copied from 1, 6 copied from 3, 7 copied from 2
-
     """
     def find_iteration(search, len_seed):
         total_len = len_seed
